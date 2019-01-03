@@ -2,4 +2,5 @@ Mon projet personnel consiste  à la création d'un site touristique . J'ai choi
  Guesthouse Yonol propose un jardin et une terrasse. Cet établissement possède une cuisine commune et un restaurant.
 Toutes les chambres de l'auberge disposent d'une terrasse avec vue sur le jardin. Les chambres donnent accès à une salle de bains commune. Il possède aussi un restaurant et un bar . Vous bénéficiez aussi d'une connexion Wi-Fi est gratuite.
 
+Guesthouse yonol est un lieu très agréable: une très jolie chambre, très bien équipée, avec toutes ces petites terrasses autour. Et quel bonheur toute cette verdure et ces arbres fleuris dans lequel les oiseaux nous offrent un joli chant tous les matins au petit-déjeuner. Terrasse super agréable pour se détendre dans ces deux hamacs et prendre le temps d'échanger avec tout le personnel et les voyageurs.
 
