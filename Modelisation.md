@@ -1,1 +1,1 @@
-![](swotttttttt)J'ai collecte quelques inforfations concernant la creation du site touristique. J'ai fait le diagramme de swot et j'ai fait le recensement de quelques photos du milieu.
+J'ai collecte quelques inforfations concernant la creation du site touristique. J'ai fait le diagramme de swot et j'ai fait le recensement de quelques photos du milieu.
