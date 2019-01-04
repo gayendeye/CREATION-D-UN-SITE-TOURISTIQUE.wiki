@@ -1,6 +1,8 @@
-**J'ai collecte quelques informations concernant la création du site touristique. J'ai fait le diagramme de swot et j'ai fait le recensement de quelques photos du milieu**
+J'ai collecte quelques informations concernant la création du site touristique. J'ai fait le diagramme de swot et j'ai fait le recensement de quelques photos du milieu
 
 ![alt tag](https://user-images.githubusercontent.com/45309017/50690748-261a1500-1037-11e9-8e8d-02468d7a4604.PNG)
+
+Là vous avez la représentation du diagramme de SWOT du site touristique qui contient les FORCES , les FAIBLESSES , les opportunitees et les menances .
 
 (![alt tag](https://user-images.githubusercontent.com/45309017/50711023-0271c180-106d-11e9-9659-861cd8f63a37.jpg)
 
@@ -9,3 +11,6 @@
 ![alt tag](https://user-images.githubusercontent.com/45309017/50711208-be32f100-106d-11e9-970f-6214b3754e0a.jpg) 
 
 ![alt tag](https://user-images.githubusercontent.com/45309017/50711211-bffcb480-106d-11e9-8ad2-28152c944939.jpg)
+
+J'ai collecté quelques photos des lieux touristiques se trouvant au Sénégal . Au fil de la démarche du projet j'aisseyerai 
+de faire plus de recherche pour une meilleure développement de mon site. 
