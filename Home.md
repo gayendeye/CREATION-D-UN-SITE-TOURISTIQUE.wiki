@@ -1,5 +1,8 @@
- Mon site consiste à la création d'un site touristique . Le mot tourisme désigne de voyager pour son plaisir hors de ses lieux de vie habituels , et d'y résider de façon temporaire. De ce fait j'ai eu l’idée de créer un site touristique permettant aux voyageurs de mieux visiter l’Afrique plus précisément la Casamance. 
+** Mon site consiste à la création d'un site touristique . Le mot tourisme désigne de voyager pour son plaisir hors de ses lieux de vie habituels , et d'y résider de façon temporaire. De ce fait j'ai eu l’idée de créer un site touristique permettant aux voyageurs de mieux visiter l’Afrique plus précisément le Senegal. **
 
-La Casamance est une région naturelle située à l'Ouest de l’Océan Atlantique et à l'Est de la rivière Kulunti , en Afrique.
-Elle est réputée pour ses palmiers, ses forets ainsi que ses mangroves...
-La basse Casamance est une destination touristique , car c'est la plus jolie ville de la région .
+**Le secteur du tourisme au Sénégal est sur une phase ascendante, après avoir connu ces dernières années une période de trouble. Le pays de la « teranga » attire à nouveau de nombreux touristes. **
+
+**Proposant un large éventail d’informations, de la présentation générale du “pays Sénégal” à l’histoire des différentes ethnies composant sa population en passant par les hébergements touristiques de la Petite Côte, Senegal-Online a, et depuis sa première mise en ligne, la volonté d’être le guide de voyages hôtels et safari présentant l’information la plus complète relative au pays de la “Teranga”.**
+
+**C’est ainsi que l’internaute, outre la faune et la flore des différents parcs nationaux et réserves naturelles du pays, découvrira des centres urbains que l’histoire du pays et celle de la France ont en commun : Saint-Louis et son patrimoine architectural, le Festival International de Jazz de Saint-Louis, l’île de Gorée avec ses maisons aux couleurs pastel et son histoire controversée, Dakar – l’une des principales mégapoles de l’Afrique de l’ouest ; sans oublier les différentes possibilités d’hébergement (du campement villageois en Casamance au lodge 5 étoiles et tourisme d’affaires), tous les conseils en termes de formalités, de santé, de coutumes, argent, les modes de transport pour rejoindre l’Afrique de l’Ouest ainsi que pour voyager à l’intérieur du pays.**
+
